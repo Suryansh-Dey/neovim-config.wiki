@@ -10,3 +10,22 @@
 - Use `nvim` command to open a neovim in a directory. Instead of `nvim <file name>`. Since this way your session gets saved so when you reopen it on same from same directory, even cursor position stays as it is!!
 - Use `<leader>`\<tab number\> to jump to that tab. `<leader><leader>` to jump back to previously focused tab. Harpoon who?
 - Hit `<leader>`ch to know basic NvChad key bindings.
+
+# Troubleshooting
+### Markdown-preview clone fail
+<details>
+<summary>Linux</summary>
+
+```bash
+rm ~/.local/share/nvim/lazy/markdown-preview.nvim -rf && nvim
+```
+</details>
+<details>
+<summary>Windows</summary>
+In powershell
+
+```powershell
+rm $HOME/AppData/Local/nvim-data/lazy/markdown-preview.nvim -Force
+nvim
+```
+</details>

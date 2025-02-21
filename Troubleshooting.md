@@ -1,4 +1,4 @@
-# Troubleshooting
+# Here are fix of some common issues
 ### Markdown-preview clone fail
 <details>
 <summary>Linux</summary>

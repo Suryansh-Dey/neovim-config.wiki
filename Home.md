@@ -1,8 +1,10 @@
 ## Here are some bindings which I use on daily basis
 
 *`<leader>` refers to space bar*
-- `<leader>`e to open file tree and `<leader>`o to open the file under cursor and close file tree.
+- `<leader>`e to open file tree and `<leader>`q to close previous window, in this case, to close file tree. *(`Alt-f` also toggles file tree)*
+- `<leader>`ff to fuzzy find through files.
 - `Alt-i` and `Alt-v` to toggle full screen and horizontal terminal respectively.
+- Use <TAB> key to cycle through auto-completion menu.
 - Use leap plugin to navigate around everything, even file tree
     - to go to something below the cursor, hit f then \<first character of target word\> \<second character of target word\> \<label being shown at 3rd character\>
     - to go to something above the cursor, hit s then \<first character of target word\> \<second character of target word\> \<label being shown at 3rd character\>

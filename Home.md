@@ -1,6 +1,7 @@
 ## Here are some bindings which I use on daily basis
-
 *`<leader>` refers to space bar*
+
+- **Hit `<leader>ch` to know basic NvChad key bindings.**
 - `<leader>e` to open file tree and `<leader>q` to close previous window, in this case, to close file tree. *(`Alt-f` also toggles file tree)*
 - `<leader>ff` to fuzzy find through files.
 - `Alt-i` and `Alt-v` to toggle full screen and horizontal terminal respectively.
@@ -11,15 +12,14 @@
 - Refer to [nvim-surround](https://github.com/kylechui/nvim-surround?tab=readme-ov-file#rocket-usage) to surround with brackets in a blink! *Note the remaps mentioned in readme*
 - Use `nvim` command to open a neovim in a directory. Instead of `nvim <file name>`. Since this way your session gets saved so when you reopen it on same from same directory, even cursor position stays as it is!!
 - Use `<leader>`\<tab number\> to jump to that tab. `<leader><leader>` to jump back to previously focused tab. Harpoon who?
-- Hit `<leader>ch` to know basic NvChad key bindings.
 
-# LSP helps
+## LSP helps
 - `Shift-k` to know about the symbol or variable.
 - `gd` to go to definition.
 - `gs` to search through all symbols or variables.
 - `<leader>ra` to rename a variable.
 
-# Git integration
+## Git integration
 - `]h` for next git change or `[h` for previous git change.
 - `<leader>gh` to show git change on that area.
 - `<leader>rh` to undo gi change in that area.

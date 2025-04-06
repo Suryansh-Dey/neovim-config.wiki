@@ -24,3 +24,7 @@
 - `<leader>gh` to show git change on that area.
 - `<leader>rh` to undo gi change in that area.
 - `<leader>gt` to see all git changes across files.
+
+## Bonus
+Let's say you are at position 2. `''` brings you back to where you came from (let say position 1) but, unlike `Ctr-o`, considers only current buffer. 
+ Also after jumping back to position 1, again hitting `''` you will go again at position 2, unlike `Ctr-o` or `Ctr-i` which pollutes jump-list. So you can switch between two places in a buffer again and again!

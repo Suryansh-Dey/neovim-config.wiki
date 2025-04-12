@@ -1,4 +1,4 @@
-## Here are some bindings to get started
+## Navigation
 *`<leader>` refers to space bar*
 
 - **Hit `<leader>ch` to know basic NvChad key bindings.**
@@ -25,6 +25,11 @@
 - `<leader>gh` to show git change on that area.
 - `<leader>rh` to undo gi change in that area.
 - `<leader>gt` to see all git changes across files.
+
+## Multi-cursor
+- `Ctrl-n` to do get cursor on next match of file under cursor too. Use `q` to skip a match.
+- `Ctrl-arrow` to make multiple cursors in that direction.
+- `<Tab>` to switch to normal mode from visual mode 
 
 ## Bonus
 Let's say you are at position 2. `''` brings you back to where you came from (let say position 1) but, unlike `Ctr-o`, considers only current buffer. 

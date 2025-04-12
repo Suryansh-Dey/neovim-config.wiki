@@ -1,4 +1,4 @@
-## Here are some bindings which I use on daily basis
+## Here are some bindings to get started
 *`<leader>` refers to space bar*
 
 - **Hit `<leader>ch` to know basic NvChad key bindings.**
@@ -18,6 +18,7 @@
 - `gd` to go to definition.
 - `gs` to search through all symbols or variables.
 - `<leader>ra` to rename a variable.
+- `<leader>ca` for LSP fix.
 
 ## Git integration
 - `]h` for next git change or `[h` for previous git change.

@@ -18,7 +18,7 @@
 - `gd` to go to definition.
 - `gs` to search through all symbols or variables.
 - `<leader>ra` to rename a variable.
-- `<leader>ca` for LSP fix.
+- `gra` for LSP fix.
 
 ## Git integration
 - `]h` for next git change or `[h` for previous git change.
@@ -34,7 +34,3 @@
 ## Build and run
 You can hit `<leader>xi` or `<leader>xh` or `<leader>xv` to execute file under cursor in full-screen or horizontal or vertical terminal respectively.  
 Edit `~/.config/nvim/lua/executors.lua` for custom build or test script!
-
-## Bonus
-Let's say you are at position 2. `''` brings you back to where you came from (let say position 1) but, unlike `Ctr-o`, considers only current buffer. 
- Also after jumping back to position 1, again hitting `''` you will go again at position 2, unlike `Ctr-o` or `Ctr-i` which pollutes jump-list. So you can switch between two places in a buffer again and again!

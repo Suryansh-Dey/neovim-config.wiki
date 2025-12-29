@@ -1,5 +1,6 @@
 Here is a nice `~/.tmux.conf` to use with
 ```tmux
+set -g mouse on
 set -g base-index 1
 setw -g pane-base-index 1
 set -g renumber-windows on

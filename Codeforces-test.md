@@ -2,7 +2,7 @@ Make a file `test.txt` in same dir where neovim is opened.Paste your [codeforces
 Now `<leader>xv` will run the current cpp file and show the output using that `test.txt` as input.
 
 To see diff between your output and correct output, make a file `output.txt`.  
-Now `<leader>xv` will also show if it passed. If it failed then diff will be shown.  
+Now `<leader>xv` will also show if test passed followed by the diff.  
 **BUT** it need a cp_test(takes program output as stdin and expected output file path as first argument) command available in your system. Now you may think of inbuilt GNU diff but it was suitable to diff [codeforces](https://codeforces.com) testcase formats.
 
 Here is a good rust program to this diff.
@@ -66,5 +66,5 @@ fn main() {
     print_diff(&output, &correct);
 }
 ```
-Now chatGPT according to your OS to generate compile and make it a system command accessible from anywhere. It's easy with rust. Trust me!  
+Now chatGPT according to your OS to compile and make it a system command accessible from anywhere. It's easy with rust. Trust me!  
 *Obviously, I don't have rights to publish this binary in any repository*  

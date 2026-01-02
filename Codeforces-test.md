@@ -1,0 +1,65 @@
+Make a file `test.txt` in same dir where neovim is opened.Paste your [codeforces](https://codeforces.com) testcase input there.  
+Now `<leader>xv` will run the current cpp file and show the output using that `test.txt` as input.
+
+To see diff between your output and correct output, make a file `output.txt`.  
+Now `<leader>xv` will also show if it passed. If it failed then diff will be shown.  
+**BUT** it need a cp_test command available in your system. Now you may think of inbuilt GNU diff but it was suitable to diff [codeforces](https://codeforces.com) testcase formats.
+
+Here is a good rust program to this diff.
+```rust
+use std::{cmp::max, fs, io::Read};
+
+mod colors {
+    pub const RED_BOLD: &str = "\x1b[1;31m";
+    pub const RED: &str = "\x1b[31m";
+    pub const GREEN_BOLD: &str = "\x1b[1;32m";
+    pub const RESET: &str = "\x1b[0m";
+}
+fn print_diff(output: &[&str], correct: &[&str]) {
+    for i in 0..max(output.len(), correct.len()) {
+        let output_line = output.get(i).map(|s| *s).unwrap_or("");
+        let correct_line = correct.get(i).map(|s| *s).unwrap_or("");
+        if output_line != correct_line {
+            println!(
+                "{}{output_line} {}{correct_line}{} |{}",
+                colors::RED_BOLD,
+                colors::GREEN_BOLD,
+                colors::RESET,
+                i + 1
+            );
+        } else {
+            println!("{}", output_line)
+        }
+    }
+}
+fn main() {
+    let correct_filename = std::env::args()
+        .nth(1)
+        .expect("Expected output file provided as argument");
+
+    let correct = fs::read_to_string(&correct_filename)
+        .expect(&format!("Cannot read {correct_filename} file"));
+    let correct: Vec<&str> = correct
+        .split('\n')
+        .map(|s| s.trim())
+        .filter(|s| s.len() != 0)
+        .collect();
+
+    let mut output = String::new();
+    std::io::stdin().read_to_string(&mut output).unwrap();
+    let output: Vec<&str> = output
+        .split('\n')
+        .map(|s| s.trim())
+        .filter(|s| s.len() != 0)
+        .collect();
+
+    if output == correct {
+        println!("{}Passed!{}", colors::GREEN_BOLD, colors::RESET);
+    } else {
+        println!("{}Failed{}", colors::RED, colors::RESET);
+    }
+    print_diff(&output, &correct);
+}
+```
+Now chatGPT according to your OS to generate compile and make it a system command accessible from anywhere. It's easy with rust. Trust me!
+*Obviously, I don't have rights to publish this binary in any repository*  

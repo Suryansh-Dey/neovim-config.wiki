@@ -3,7 +3,7 @@ Now `<leader>xv` will run the current cpp file and show the output using that `t
 
 To see diff between your output and correct output, make a file `output.txt`.  
 Now `<leader>xv` will also show if it passed. If it failed then diff will be shown.  
-**BUT** it need a cp_test command available in your system. Now you may think of inbuilt GNU diff but it was suitable to diff [codeforces](https://codeforces.com) testcase formats.
+**BUT** it need a cp_test(takes program output as stdin and expected output file path as first argument) command available in your system. Now you may think of inbuilt GNU diff but it was suitable to diff [codeforces](https://codeforces.com) testcase formats.
 
 Here is a good rust program to this diff.
 ```rust
@@ -13,6 +13,7 @@ mod colors {
     pub const RED_BOLD: &str = "\x1b[1;31m";
     pub const RED: &str = "\x1b[31m";
     pub const GREEN_BOLD: &str = "\x1b[1;32m";
+    pub const GREEN: &str = "\x1b[32m";
     pub const RESET: &str = "\x1b[0m";
 }
 fn print_diff(output: &[&str], correct: &[&str]) {
@@ -21,14 +22,13 @@ fn print_diff(output: &[&str], correct: &[&str]) {
         let correct_line = correct.get(i).map(|s| *s).unwrap_or("");
         if output_line != correct_line {
             println!(
-                "{}{output_line} {}{correct_line}{} |{}",
+                "{}{output_line} {}{correct_line} |{}",
                 colors::RED_BOLD,
-                colors::GREEN_BOLD,
                 colors::RESET,
                 i + 1
             );
         } else {
-            println!("{}", output_line)
+            println!("{}{}{}", colors::GREEN, output_line, colors::RESET);
         }
     }
 }
@@ -61,5 +61,5 @@ fn main() {
     print_diff(&output, &correct);
 }
 ```
-Now chatGPT according to your OS to generate compile and make it a system command accessible from anywhere. It's easy with rust. Trust me!
+Now chatGPT according to your OS to generate compile and make it a system command accessible from anywhere. It's easy with rust. Trust me!  
 *Obviously, I don't have rights to publish this binary in any repository*  

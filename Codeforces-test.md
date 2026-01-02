@@ -18,17 +18,22 @@ mod colors {
 }
 fn print_diff(output: &[&str], correct: &[&str]) {
     for i in 0..max(output.len(), correct.len()) {
-        let output_line = output.get(i).map(|s| *s).unwrap_or("");
-        let correct_line = correct.get(i).map(|s| *s).unwrap_or("");
+        let output_line = output.get(i).map(|s| *s).unwrap_or("-");
+        let correct_line = correct.get(i).map(|s| *s).unwrap_or("-");
         if output_line != correct_line {
             println!(
-                "{}{output_line} {}{correct_line} |{}",
+                "{}| {}{output_line} {}{correct_line}",
+                i + 1,
                 colors::RED_BOLD,
                 colors::RESET,
-                i + 1
             );
         } else {
-            println!("{}{}{}", colors::GREEN, output_line, colors::RESET);
+            println!(
+                "{}| {}{output_line}{}",
+                i + 1,
+                colors::GREEN,
+                colors::RESET
+            );
         }
     }
 }

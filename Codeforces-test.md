@@ -1,8 +1,10 @@
 Make a file `test.txt` in same dir where neovim is opened. Paste your [codeforces](https://codeforces.com) testcase input there.  
 Now `<leader>xv` will run the current cpp file and show the output using that `test.txt` as input.
 
-To see diff between your output and correct output, make a file `output.txt`.  
-Now `<leader>xv` will also show if test passed followed by the diff like this
+*Following feature is supported only in v2 branch. (I currently use)*
+
+To see diff between your output and correct output, make a file `output.txt`. Paste the correct output there.  
+Now `<leader>xv` will also show if test passed followed by the diff like this  
 <img width="171" height="234" alt="image" src="https://github.com/user-attachments/assets/d1b7fd1c-cecc-4f7b-a5bc-0c65dde943ad" />
 
 **BUT** it needs a cp_test (takes program output as stdin and expected output file path as first argument) command available in your system. Now you may think of inbuilt GNU diff but it was suitable to diff [codeforces](https://codeforces.com) testcase formats.

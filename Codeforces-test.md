@@ -7,7 +7,7 @@ To see diff between your output and correct output, make a file `output.txt`. Pa
 Now `<leader>xv` will also show if test passed followed by the diff like this  
 <img width="171" height="234" alt="image" src="https://github.com/user-attachments/assets/d1b7fd1c-cecc-4f7b-a5bc-0c65dde943ad" />
 
-**BUT** it needs a cp_test (takes program output as stdin and expected output file path as first argument) command available in your system. Now you may think of inbuilt GNU diff but it was suitable to diff [codeforces](https://codeforces.com) testcase formats.
+<!--**BUT** it needs a cp_test (takes program output as stdin and expected output file path as first argument) command available in your system. Now you may think of inbuilt GNU diff but it was suitable to diff [codeforces](https://codeforces.com) testcase formats.
 
 Here is a good rust program to this diff.
 ```rust
@@ -71,4 +71,4 @@ fn main() {
 }
 ```
 Now chatGPT according to your OS to compile and make it a system command, accessible from anywhere. It's easy with rust. Trust me!  
-*Obviously, I don't have rights to publish this binary in any repository*  
+*Obviously, I don't have rights to publish this binary in any repository*-->  

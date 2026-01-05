@@ -72,3 +72,24 @@ fn main() {
 ```
 Now chatGPT according to your OS to compile and make it a system command, accessible from anywhere. It's easy with rust. Trust me!  
 *Obviously, I don't have rights to publish this binary in any repository*
+### Using Competitive companion
+make a file at `/usr/local/bin/cph` with the following content (Make sure you have python installed or port this code to another language using AI)
+```python
+#!/usr/bin/env python
+import http.server, json
+
+class Handler(http.server.BaseHTTPRequestHandler):
+    def do_POST(self):
+        content_length = int(self.headers['Content-Length'])
+        data = json.loads(self.rfile.read(content_length))
+        
+        test = data['tests'][0]
+        with open(f"input.txt", "w") as f:
+            f.write(test['input'])
+        with open(f"output.txt", "w") as f:
+            f.write(test['output'])
+        print(f"Created files for {data['name']}")
+
+http.server.HTTPServer(('127.0.0.1', 10043), Handler).serve_forever()
+```
+Now before a contest run `cph&` once and all set! Now when you will click on browser extension, Your test.txt and output.txt will be updated.

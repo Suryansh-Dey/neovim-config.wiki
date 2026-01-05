@@ -92,4 +92,4 @@ class Handler(http.server.BaseHTTPRequestHandler):
 
 http.server.HTTPServer(('127.0.0.1', 10043), Handler).serve_forever()
 ```
-Now before a contest run `cph&` once and all set! Now when you will click on browser extension, Your test.txt and output.txt will be updated.
+Now before a contest run `cph&` once (in same directory where the codes will be) and all set! Now when you will click on browser extension, Your test.txt and output.txt will be updated.

@@ -73,7 +73,7 @@ fn main() {
 Now chatGPT according to your OS to compile and make it a system command, accessible from anywhere. It's easy with rust. Trust me!  
 *Obviously, I don't have rights to publish this binary in any repository*
 ### Using Competitive companion
-make a file at `/usr/local/bin/cph` with the following content (Make sure you have python installed or port this code to another language using AI)
+Compile the following and make the binary a command, as done before.
 ```rust
 use std::fs;
 use std::io::{Read, Write};
@@ -109,4 +109,4 @@ fn main() {
     }
 }
 ```
-Now before a contest run `cph&` once (in same directory where the codes will be) and all set! Now when you will click on browser extension, Your test.txt and output.txt will be updated.
+Now before a contest run `your_command&` once (in same directory where the codes will be) and all set! Now when you will click on browser extension, Your test.txt and output.txt will be updated.

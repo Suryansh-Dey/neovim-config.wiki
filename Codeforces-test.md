@@ -89,11 +89,10 @@ fn handle_client(mut stream: TcpStream) {
         let _ = stream.write_all(response.as_bytes());
 
         if let Some(body_start) = request.find("\r\n\r\n") {
-            let data: Value = from_str(&request[body_start + 4..]).unwrap();
-            let tests = &data["tests"].as_array().unwrap()[0];
-            fs::write("input.txt", tests["input"].as_str().unwrap()).unwrap();
-            fs::write("output.txt", tests["output"].as_str().unwrap()).unwrap();
-            println!("Updated tescases for {}", data["name"].as_str().unwrap());
+            let data: Value = from_str(&request[body_start + 4..]).expect("Wrong response format. Missing body start");
+            let tests = &data["tests"].as_array().expect("Wrong response format. Missing tests field")[0];
+            fs::write("input.txt", tests["input"].as_str().expect("Wrong response format. Missing input field")).unwrap();
+            fs::write("output.txt", tests["output"].as_str().expect("Wrong response format. Missing output field")).unwrap();
         }
     }
 }

@@ -2,6 +2,7 @@ Make a file `test.txt` in same dir where neovim is opened. Paste your [codeforce
 Now `<leader>xv` will run the current cpp file and show the output using that `test.txt` as input.
 
 *Following feature is supported only in v2 branch. (I currently use)*
+(here you need to input.txt instead of test.txt. Better name right?)
 
 To see diff between your output and correct output, make a file `output.txt`. Paste the correct output there.  
 Now `<leader>xv` will also show if test passed followed by the diff like this  

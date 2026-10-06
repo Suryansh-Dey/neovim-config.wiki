@@ -1,6 +1,5 @@
 Here is a nice `~/.tmux.conf` to use with
 ```tmux
-# Mouse set to off, use ctrl+b+[ to go in scroll mode
 set -g base-index 1
 setw -g pane-base-index 1
 set -g renumber-windows on
@@ -21,7 +20,10 @@ bind -n M-Right select-pane -R
 bind -n M-Up select-pane -U
 bind -n M-Down select-pane -D
 
+# Vertical split with last-window
 bind M-a join-pane -h -s :!
+# PageUp to scroll up
+bind -n PageUp copy-mode -u
 
 # Format the status line
 set -g status-bg black

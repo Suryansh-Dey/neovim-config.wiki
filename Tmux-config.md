@@ -14,7 +14,7 @@ bind -n M-6 select-window -t 6
 bind -n M-7 select-window -t 7
 bind -n M-8 select-window -t 8
 bind -n M-9 select-window -t 9
-bind -n M-a last-window
+bind -n M-l last-window
 
 bind -n M-Left select-pane -L
 bind -n M-Right select-pane -R

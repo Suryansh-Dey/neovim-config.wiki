@@ -20,7 +20,9 @@ bind -n M-Left select-pane -L
 bind -n M-Right select-pane -R
 bind -n M-Up select-pane -U
 bind -n M-Down select-pane -D
+# vertical split last active window
 bind -n M-a join-pane -h -s :!
+# split panes to windows
 bind -n M-b break-pane
 
 

@@ -3,6 +3,7 @@ Here is a nice `~/.tmux.conf` to use with
 set -g base-index 1
 setw -g pane-base-index 1
 set -g renumber-windows on
+set -g focus-events on
 
 bind -n M-1 select-window -t 1
 bind -n M-2 select-window -t 2
@@ -19,11 +20,13 @@ bind -n M-Left select-pane -L
 bind -n M-Right select-pane -R
 bind -n M-Up select-pane -U
 bind -n M-Down select-pane -D
+bind -n M-t new-window -n "notes" "nvim ~/Notes/tmp.md"
 
 # Vertical split with last-window
 bind M-a join-pane -h -s :!
 # PageUp to scroll up
 bind -n PageUp copy-mode -u
+bind c new-window -c "#{pane_current_path}"
 
 # Format the status line
 set -g status-bg black

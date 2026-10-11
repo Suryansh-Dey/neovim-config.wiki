@@ -23,7 +23,7 @@ bind -n M-Down select-pane -D
 bind -n M-t new-window -n "notes" "nvim ~/Notes/tmp.md"
 
 # Vertical split with last-window
-bind M-a join-pane -h -s :!
+bind -n M-a join-pane -h -s :!
 # PageUp to scroll up
 bind -n PageUp copy-mode -u
 bind c new-window -c "#{pane_current_path}"

@@ -1,5 +1,3 @@
-# Neovim Daily Keymaps Reference
-
 > **Leader Key**: `<Space>`  
 > All shortcuts are organized by category and daily workflow.
 

@@ -222,22 +222,22 @@ Add and manipulate multiple cursors simultaneously:
 
 | Key | Mode | Description |
 | :--- | :---: | :--- |
-| `<M-j>` | `n`, `x` | Add cursor on the line below |
-| `<M-k>` | `n`, `x` | Add cursor on the line above |
-| `<M-J>` | `n`, `x` | Skip adding cursor below |
-| `<M-K>` | `n`, `x` | Skip adding cursor above |
-| `<M-n>` | `n`, `x` | Add cursor matching word/selection |
-| `<M-N>` | `n`, `x` | Skip cursor matching word/selection |
-| `<M-p>` | `n`, `x` | Add cursor matching previous occurrence |
-| `<M-P>` | `n`, `x` | Skip cursor matching previous occurrence |
+| `<Down>` | `n`, `x` | Add cursor on the line below |
+| `<Up>` | `n`, `x` | Add cursor on the line above |
+| `<S-Down>` | `n`, `x` | Skip adding cursor below |
+| `<S-Up>` | `n`, `x` | Skip adding cursor above |
+| `<C-n>` | `n`, `x` | Add cursor matching word/selection |
+| `<C-S-n>` | `n`, `x` | Skip cursor matching word/selection |
+| `<C-p>` | `n`, `x` | Add cursor matching previous occurrence |
+| `<C-S-p>` | `n`, `x` | Skip cursor matching previous occurrence |
 | `<M-LeftMouse>` | `n` | Add / remove cursor by clicking |
 | `<M-LeftDrag>` | `n` | Drag multiple cursors |
 
 ### When Multi-Cursors are Active:
 | Key | Mode | Description |
 | :--- | :---: | :--- |
-| `<Up>` / `<Down>` | `n`, `x` | Select next / previous cursor as primary |
-| `<M-x>` | `n`, `x` | Delete current primary cursor |
+| `<Left>` / `<Right>` | `n`, `x` | Select previous / next cursor as primary |
+| `<C-x>` | `n`, `x` | Delete current primary cursor |
 | `<Esc>` | `n` | Clear all extra cursors (or re-enable if disabled) |
 
 ---
